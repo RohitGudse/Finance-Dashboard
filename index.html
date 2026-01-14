@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Finance Dashboard</title>
+
+   
+    <link rel="stylesheet" href="./Finance.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Header -->
+        <header>
+            <h1>📈 Finance Dashboard</h1>
+            <input type="text" id="search" placeholder="Search stock...">
+            <button onclick="openModal()">+ Add Stock</button>
+        </header>
+
+        <!-- Stock Cards -->
+        <div class="stocks" id="stockList"></div>
+
+        <!-- Chart -->
+        <div class="chart-box">
+            <canvas id="stockChart"></canvas>
+        </div>
+
+    </div>
+
+    <!-- Add Stock Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h3>Add New Stock</h3>
+            <input type="text" id="stockName" placeholder="Stock Name">
+            <input type="number" id="stockPrice" placeholder="Price">
+            <button onclick="addStock()">Add</button>
+            <span onclick="closeModal()">✖</span>
+        </div>
+    </div>
+
+
+    <!-- [==========================================================] -->
+
+    <!-- Chat Toggle -->
+    <button class="chat-toggle" onclick="toggleChat()">💬</button>
+
+    <!-- Chat Panel -->
+    <div class="chat-panel" id="chatPanel">
+        <div class="chat-header">
+            <h3>Live Market Chat</h3>
+            <span onclick="toggleChat()">✖</span>
+        </div>
+
+        <div class="chat-messages" id="chatMessages"></div>
+
+        <div class="chat-input">
+            <input type="text" id="chatText" placeholder="Type message...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script src="./Finance.js">
+   
+    </script>
+</body>
+
+</html>
